@@ -1,0 +1,30 @@
+{
+  "name": "@raihnodev/pix-utils",
+  "version": "1.0.0",
+  "description": "Gerador, parser e validador de BR Code (Pix) em TypeScript, sem dependências.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test"
+  },
+  "keywords": ["pix", "brcode", "emv", "qrcode", "brazil", "pagamentos", "typescript", "copia-e-cola"],
+  "author": "RaihNoDev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaihNoDev2/pix-utils.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
